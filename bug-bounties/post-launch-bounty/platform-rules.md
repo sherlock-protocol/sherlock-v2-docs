@@ -37,17 +37,31 @@ Links to gists, repositories, documents or videos can add detail, but they don't
 
 #### Submission Deposit
 
-Most programs ask for a deposit with each report: 250 USDC by default, paid in **native USDC on Polygon** (contract `0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359`). Other tokens (such as USDC.e) and other networks aren't detected. The deposit for each severity is shown on the submission form, next to each severity, once you start a report. Some programs don't charge a deposit for every severity. What happens to a deposit depends on the report's outcome and on who triaged it.
+Most programs ask for a deposit with each report: 250 USDC by default, paid in **native USDC on Polygon** (contract `0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359`). Other tokens (such as USDC.e) and other networks aren't detected. The deposit for each severity is shown on the submission form, next to each severity, once you start a report. Some programs don't charge a deposit for every severity. If you send less than the deposit, send the rest to the same address before you submit. If you send more, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) to get the extra back. What happens to a deposit depends on the report's outcome and on who triaged it.
 
 #### Deposit Refunds
 
-Most reports are triaged by Sherlock. If Sherlock triages your report, your deposit is refunded once the report is closed, unless the report is spam, AI-generated or clearly out of scope.
+Most reports are triaged by Sherlock. Some are reviewed by an outside expert triager from Sherlock's researcher community, and on those the deposit pays the triager for their time. A reward for a valid report is always paid by the protocol team and is separate from the deposit.
 
-Some reports are reviewed by an outside expert triager from Sherlock's researcher community, and on those externally judged submissions the deposit pays the triager for their time. If an externally judged report is valid, the deposit still goes to the triager, but you can receive a credit for it to use on a future submission.
+**Triaged by Sherlock:**
 
-**How refunds are paid.** Refunds are paid in native USDC on Polygon.
+* **Valid and the first report of the issue:** your deposit is refunded, and the protocol team pays the reward.
+* **Duplicate or already known** (for example, an earlier bug bounty submission, a finding in an audit report, or an issue the protocol team already knew about): your deposit is refunded.
+* **Invalid:** your deposit is refunded, unless the report is spam, AI-generated or otherwise low quality.
 
-**Sent on the wrong network or token?** The deposit isn't detected and the report isn't submitted. Open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with the transaction hash.
+**Triaged by an outside triager:**
+
+* **Valid and the first report of the issue:** your deposit goes to the triager. The protocol team pays the reward, and you get a credit for a free future submission.
+* **Duplicate or already known:** your deposit goes to the triager, and you get a credit for a free future submission.
+* **Invalid:** your deposit goes to the triager.
+
+**Breaking the platform rules.** If you break these rules while finding or reporting an issue (for example, by testing on a live network, disclosing the issue without the protocol team's permission, or threatening them), your deposit isn't refunded, whatever the outcome of the report.
+
+**Using a credit.** A credit covers the deposit on one future submission, on any program. Before you submit, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with the submission the credit came from and the program you want to use it on.
+
+**How refunds are paid.** Refunds are paid in native USDC on Polygon, to a Polygon address you send us when your report is closed.
+
+**Sent on the wrong network or token?** The deposit isn't detected and the report can't be submitted. To submit it, send a new deposit in native USDC on Polygon. To get the first payment back, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with the transaction hash. Once we've checked it, we'll send it back to the address it came from.
 
 **Deposit not refunded?** If your deposit wasn't refunded and you believe it should have been, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with your submission ID or the report's title.
 
