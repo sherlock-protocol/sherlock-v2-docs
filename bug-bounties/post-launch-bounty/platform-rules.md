@@ -37,7 +37,7 @@ Links to gists, repositories, documents or videos can add detail, but they don't
 
 #### Submission Deposit
 
-Most programs ask for a deposit with each report: 250 USDC by default, paid in **native USDC on Polygon** (contract `0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359`). Other tokens (such as USDC.e) and other networks aren't detected. The deposit for each severity is shown on the submission form, next to each severity, once you start a report. Some programs don't charge a deposit for every severity. What happens to a deposit depends on the report's outcome and on who triaged it.
+Most programs ask for a deposit with each report: 250 USDC by default, paid in **native USDC on Polygon** (contract `0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359`). Other tokens (such as USDC.e) and other networks aren't detected. The deposit for each severity is shown on the submission form, next to each severity, once you start a report. Some programs don't charge a deposit for every severity. If you send less than the deposit, send the rest to the same address before you submit. If you send more, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) to get the extra back. What happens to a deposit depends on the report's outcome and on who triaged it.
 
 #### Deposit Refunds
 
@@ -54,6 +54,8 @@ Most reports are triaged by Sherlock. Some are reviewed by an outside expert tri
 * **Valid and the first report of the issue:** your deposit goes to the triager. The protocol team pays the reward, and you get a credit for a free future submission.
 * **Duplicate or already known:** your deposit goes to the triager, and you get a credit for a free future submission.
 * **Invalid:** your deposit goes to the triager.
+
+**Breaking the platform rules.** If you break these rules while finding or reporting an issue (for example, by testing on a live network, disclosing the issue without the protocol team's permission, or threatening them), your deposit isn't refunded, whatever the outcome of the report.
 
 **Using a credit.** A credit covers the deposit on one future submission, on any program. Before you submit, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with the submission the credit came from and the program you want to use it on.
 
