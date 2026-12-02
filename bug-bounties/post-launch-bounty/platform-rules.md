@@ -46,18 +46,20 @@ Most reports are triaged by Sherlock. Some are reviewed by an outside expert tri
 **Triaged by Sherlock:**
 
 * **Valid and the first report of the issue:** your deposit is refunded, and the protocol team pays the reward.
-* **Duplicate of an earlier report that wasn't public** (for example, an undisclosed earlier bug bounty submission): your deposit is refunded.
+* **Duplicate of an issue that wasn't public** (for example, an undisclosed earlier bug bounty submission, or an issue the protocol team already knew about privately): your deposit is refunded.
 * **Already public before you submitted** (for example, in an audit report, a public fix or a public issue): your deposit isn't refunded. Check for public reports before you submit.
 * **Invalid:** your deposit is refunded, unless the report is spam, AI-generated or clearly out of scope.
 
 **Triaged by an outside triager:**
 
 * **Valid and the first report of the issue:** your deposit goes to the triager. The protocol team pays the reward, and you get a credit for a free future submission.
-* **Duplicate of an earlier report that wasn't public:** your deposit goes to the triager, and you get a credit for a free future submission.
+* **Duplicate of an issue that wasn't public:** your deposit goes to the triager, and you get a credit for a free future submission.
 * **Already public before you submitted:** your deposit goes to the triager.
 * **Invalid:** your deposit goes to the triager.
 
-**How refunds are paid.** Refunds are paid in native USDC on Polygon.
+**Using a credit.** A credit covers the deposit on one future submission, on any program. Before you submit, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with the submission the credit came from and the program you want to use it on.
+
+**How refunds are paid.** Refunds are paid in native USDC on Polygon, to a Polygon address you send us when your report is closed.
 
 **Sent on the wrong network or token?** The deposit isn't detected and the report isn't submitted. Open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with the transaction hash.
 
