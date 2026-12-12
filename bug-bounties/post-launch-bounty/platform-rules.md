@@ -37,7 +37,7 @@ Links to gists, repositories, documents or videos can add detail, but they don't
 
 #### Submission Deposit
 
-Most programs ask for a deposit with each report: 250 USDC by default, paid in **native USDC on Polygon** (contract `0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359`). Other tokens (such as USDC.e) and other networks aren't detected. The deposit for each severity is shown on the submission form, next to each severity, once you start a report. Some programs don't charge a deposit for every severity. If you send less than the deposit, send the rest to the same address before you submit. If you send more, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) to get the extra back. What happens to a deposit depends on the report's outcome and on who triaged it.
+Most programs ask for a deposit with each report: 250 USDC by default, paid in **USDC on Polygon**: native USDC (contract `0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359`) or bridged USDC.e (contract `0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174`). Other tokens and other networks aren't detected. The deposit for each severity is shown on the submission form, next to each severity, once you start a report. Some programs don't charge a deposit for every severity. If you send less than the deposit, send the rest to the same address before you submit. If you send more, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) to get the extra back. What happens to a deposit depends on the report's outcome and on who triaged it.
 
 #### Deposit Refunds
 
@@ -61,7 +61,7 @@ Most reports are triaged by Sherlock. Some are reviewed by an outside expert tri
 
 **How refunds are paid.** Refunds are paid in native USDC on Polygon, to a Polygon address you send us when your report is closed.
 
-**Sent on the wrong network or token?** The deposit isn't detected and the report can't be submitted. To submit it, send a new deposit in native USDC on Polygon. To get the first payment back, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with the transaction hash. Once we've checked it, we'll send it back to the address it came from.
+**Sent on the wrong network or token?** The deposit isn't detected and the report can't be submitted. To submit it, send a new deposit in USDC or USDC.e on Polygon. To get the first payment back, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with the transaction hash. Once we've checked it, we'll send it back to the address it came from.
 
 **Deposit not refunded?** If your deposit wasn't refunded and you believe it should have been, open a ticket in the [Sherlock Discord](https://discord.com/invite/MABEWyASkp) with your submission ID or the report's title.
 
